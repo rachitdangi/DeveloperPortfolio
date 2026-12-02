@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Developer Ecosystem | Rachit Dangi</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f7fb;
+            color: #222;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #172554;
+            color: white;
+            text-align: center;
+            padding: 45px 20px;
+        }
+
+        header h1 {
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+
+        nav {
+            background: #1e40af;
+            padding: 14px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 12px;
+            font-weight: bold;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 35px auto;
+            padding: 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 25px;
+            color: #172554;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+        }
+
+        .card h3 {
+            color: #1d4ed8;
+            margin-bottom: 10px;
+        }
+
+        .card a {
+            display: inline-block;
+            margin-top: 12px;
+            color: #1d4ed8;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .about {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            margin-top: 30px;
+        }
+
+        footer {
+            background: #172554;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        @media (max-width: 600px) {
+            nav a {
+                display: inline-block;
+                margin: 5px;
+            }
+
+            header h1 {
+                font-size: 25px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Developer Ecosystem Portfolio</h1>
+    <p>Linux | Shell Scripting | API | Web Development</p>
+    <p>Rachit Dangi | K.R. Mangalam University</p>
+    <p>B.Tech CSE (AI & ML) | Batch 2026–2030</p>
+</header>
+
+<nav>
+    <a href="#projects">Projects</a>
+    <a href="#about">About</a>
+    <a href="https://github.com/rachitdangi" target="_blank">GitHub</a>
+</nav>
+
+<main class="container">
+
+    <h2 class="section-title" id="projects">My Project Modules</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Linux Documentation</h3>
+            <p>Linux commands, terminal operations and system information.</p>
+            <a href="Linux/linux_commands.md">View Documentation</a>
+        </div>
+
+        <div class="card">
+            <h3>Shell Scripts</h3>
+            <p>Automation scripts for backup, cleanup and system information.</p>
+            <a href="ShellScripts/">View Scripts</a>
+        </div>
+
+        <div class="card">
+            <h3>API User Dashboard</h3>
+            <p>Interactive dashboard displaying 10 users with search functionality.</p>
+            <a href="API/index.html">Open Dashboard</a>
+        </div>
+
+        <div class="card">
+            <h3>Developer Portfolio</h3>
+            <p>Personal portfolio showcasing skills and development work.</p>
+            <a href="Portfolio/README.md">View Portfolio Details</a>
+        </div>
+
+        <div class="card">
+            <h3>Project Screenshots</h3>
+            <p>Visual evidence of completed project modules and scripts.</p>
+            <a href="Screenshots/">View Screenshots</a>
+        </div>
+
+    </div>
+
+    <section class="about" id="about">
+        <h2>About This Project</h2>
+        <p>
+            This project demonstrates practical knowledge of Linux,
+            Bash scripting, GitHub, REST APIs and web development.
+            It combines multiple development tasks into one
+            organized developer ecosystem.
+        </p>
+        <p><strong>Student:</strong> Rachit Dangi</p>
+        <p><strong>University:</strong> K.R. Mangalam University</p>
+        <p><strong>Specialization:</strong> Computer Science – AI & ML</p>
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 Rachit Dangi | Developer Ecosystem Project</p>
+</footer>
+
+</body>
+</html>
