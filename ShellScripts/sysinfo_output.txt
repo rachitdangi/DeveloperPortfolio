@@ -1,0 +1,23 @@
+==========================================
+       SYSTEM INFORMATION REPORT
+==========================================
+Name: Rachit Dangi
+Roll Number: 2601730180
+Date: Wed Dec  2 15:14:41 UTC 2026
+------------------------------------------
+CPU INFORMATION:
+CPU Model:                               AMD Ryzen 7 7735HS with Radeon Graphics
+CPU Cores: 8
+------------------------------------------
+MEMORY INFORMATION:
+Total Memory: 7.4Gi
+Used Memory: 559Mi
+------------------------------------------
+TOP 3 PROCESSES BY CPU USAGE:
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.3  0.1  24160 15380 ?        Ss   15:10   0:00 /sbin/init
+root          90  0.2  0.1  34640 12128 ?        Ss   15:10   0:00 /usr/lib/systemd/systemd-udevd
+root         170  0.1  0.3  44096 29792 ?        Ss   15:10   0:00 /usr/bin/python3 /usr/bin/networkd-dispatcher --run-startup-triggers
+==========================================
+Report generated successfully.
+==========================================
