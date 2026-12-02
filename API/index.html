@@ -1,0 +1,143 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>API User Dashboard</title>
+    <style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+}
+
+header {
+    background: #2563eb;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+.dashboard {
+    max-width: 1100px;
+    margin: 35px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 12px;
+}
+
+.dashboard h2 {
+    margin-bottom: 20px;
+}
+
+input {
+    width: 70%;
+    padding: 13px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+button {
+    padding: 13px 20px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-left: 8px;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+#user-count {
+    margin: 20px 0;
+    font-weight: bold;
+}
+
+.user-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+}
+
+.user-card {
+    background: #eff6ff;
+    padding: 20px;
+    border-radius: 10px;
+    border-left: 5px solid #2563eb;
+    line-height: 1.8;
+}
+
+.user-card h3 {
+    color: #1d4ed8;
+    margin-bottom: 10px;
+}
+
+footer {
+    background: #1e293b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+@media (max-width: 600px) {
+    input {
+        width: 100%;
+        margin-bottom: 12px;
+    }
+
+    button {
+        margin-left: 0;
+    }
+}
+</style>
+</head>
+<body>
+
+    <header>
+        <h1>API User Dashboard</h1>
+        <p>Explore Users Using JSONPlaceholder API</p>
+    </header>
+
+    <main>
+        <section class="dashboard">
+            <h2>User Management</h2>
+
+            <input
+                type="text"
+                id="search-input"
+                placeholder="Search users by name..."
+            >
+
+            <button id="load-users">Load Users</button>
+
+            <p id="user-count">Total Users: 0</p>
+
+            <div id="user-container" class="user-container">
+                <p>Click Load Users to see users.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Created by Rachit Dangi | Developer Portfolio</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
